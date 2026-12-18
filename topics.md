@@ -4490,7 +4490,6 @@
 - [un1t/appimage-desktop-entry](https://github.com/un1t/appimage-desktop-entry) - 
 - [php/pie](https://github.com/php/pie) - 🥧 The PHP Installer for Extensions
 - [openai/openai-go](https://github.com/openai/openai-go) - The official Go library for the OpenAI API
-- [pperminov/norrvpn](https://github.com/pperminov/norrvpn) - 
 - [sectordistrict/intentrace](https://github.com/sectordistrict/intentrace) - intentrace is strace with intent, it goes all the way for you instead of half the way. intentrace is currently in beta
 - [t18d/nG-SetEnvIf](https://github.com/t18d/nG-SetEnvIf) - Downstream nG Firewall fork focussed on performance
 - [beyondcode/php-spx](https://github.com/beyondcode/php-spx) - A simple & straight-to-the-point PHP profiling extension with its built-in web UI
