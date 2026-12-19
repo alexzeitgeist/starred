@@ -1182,6 +1182,7 @@
 
 ## Kotlin 
 
+- [Mercu7io/DoFlow](https://github.com/Mercu7io/DoFlow) - Clean, offline-first Microsoft To Do style client for self-hosted OpenTodo servers (Android & Windows)
 - [hddq/restoid](https://github.com/hddq/restoid) - All-in-one encrypted, deduplicated Android data backup powered by restic
 - [adelmonte/victoria-launcher](https://github.com/adelmonte/victoria-launcher) - An open source alternative to Niagara Launcher — a minimal, list-based Android home screen.
 - [android/skills](https://github.com/android/skills) - 
@@ -2022,7 +2023,7 @@
 - [davidbeesley/claude-chill](https://github.com/davidbeesley/claude-chill) - 
 - [ahkohd/oyo](https://github.com/ahkohd/oyo) - Your complete terminal code review tool
 - [jordond/jolt](https://github.com/jordond/jolt) - ⚡️A terminal-based battery and energy monitor for macOS and Linux.
-- [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph — LSP for your editor, CLI + MCP memory for your AI agents
+- [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph — persistent memory for your AI agents
 - [bugzmanov/bookokrat](https://github.com/bugzmanov/bookokrat) - A terminal EPUB / PDF Book Reader (+djvu)
 - [MitMaro/git-interactive-rebase-tool](https://github.com/MitMaro/git-interactive-rebase-tool) - Native cross-platform full feature terminal-based sequence editor for git interactive rebase.
 - [pranav-cs-1/nexus](https://github.com/pranav-cs-1/nexus) - A terminal-based HTTP client for REST and gRPC APIs
@@ -2608,7 +2609,7 @@
 - [web-infra-dev/midscene](https://github.com/web-infra-dev/midscene) - Use the UI like a user. E2E testing in natural language.
 - [jellydn/zed-101-setup](https://github.com/jellydn/zed-101-setup) - Your ultimate guide to setting up Zed with Vim mode, tailored settings, and key bindings for a seamless coding experience
 - [cyberagiinc/DevDocs](https://github.com/cyberagiinc/DevDocs) - Completely free, private, UI based Tech Documentation MCP server. Designed for coders and software developers in mind. Easily integrate into Cursor, Windsurf, Cline, Roo Code, Claude Desktop App
-- [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) - Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, email, chats, and coding sessions. Powers Dazzi (Mac
+- [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) - Give your AI agent eyes for your files, emails & chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no Docker.
 - [composecraft/composecraft](https://github.com/composecraft/composecraft) - 
 - [clusterzx/paperless-ai](https://github.com/clusterzx/paperless-ai) - The next-gen AI DMS & Paperless-ngx companion. Auto-titles, tags, and files documents, rescues bad scans with local PaddleOCR (CPU/GPU), and lets you chat with your entire archive with cited sources. 
 - [ammaarreshi/Gemini-Search](https://github.com/ammaarreshi/Gemini-Search) - Perplexity style AI Search engine clone built with Gemini 2.0 Flash and Grounding
@@ -2712,7 +2713,7 @@
 - [felixfbecker/vscode-php-intellisense](https://github.com/felixfbecker/vscode-php-intellisense) - Advanced PHP IntelliSense for Visual Studio Code 🆚💬
 - [xdebug/vscode-php-debug](https://github.com/xdebug/vscode-php-debug) - PHP Debug Adapter for Visual Studio Code 🐞⛔
 - [thelounge/thelounge](https://github.com/thelounge/thelounge) - 💬  ‎ Modern, responsive, cross-platform, self-hosted web IRC client
-- [tabler/tabler](https://github.com/tabler/tabler) - Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL.
+- [tabler/tabler](https://github.com/tabler/tabler) - Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 7000+ icons, dark mode, RTL.
 - [nilbuild/driver.js](https://github.com/nilbuild/driver.js) - A lightweight, dependency-free JavaScript library for guiding user focus across the page.
 - [bitwarden/desktop](https://github.com/bitwarden/desktop) - The desktop vault (Windows, macOS, & Linux).
 - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) - Interactive roadmaps, guides and other educational content to help developers grow in their careers.
